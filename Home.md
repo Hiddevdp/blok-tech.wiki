@@ -19,5 +19,4 @@
 [interface.md](https://github.com/Hiddevdp/blok-tech/files/8563712/interface.md)
 [linters.md](https://github.com/Hiddevdp/blok-tech/files/8563713/linters.md)
 [local.md](https://github.com/Hiddevdp/blok-tech/files/8563714/local.md)
-[process.md](https://github.com/Hiddevdp/blok-tech/files/8563715/process.md)
-t
+[process.md](https://github.com/Hiddevdp/blok-tech/files/8563715/process.md)````

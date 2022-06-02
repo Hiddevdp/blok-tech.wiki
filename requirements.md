@@ -1,13 +1,9 @@
 # Requirements List
 
-### M
-- login, account maken
-- advertentie plaatsen
-- zoeken, sorteren, filteren naar advertenties
-- reageren op advertenties
+Een requirements list van mijn concept op de moscow methode:
 
-### S
-- Chatfunctie om te communiceren met leraar
-
-### C
-- Betaalfunctie om voor de lessen te kunnen betalen binnen de app
+| Must have| Should have| Could have|
+| ------------- |---------------| ------|
+|  login, account maken| Chatfunctie om te communiceren met leraar | Betaalfunctie om voor de lessen te kunnen betalen binnen de app |
+|  advertentie plaatsen| ||
+|  zoeken, sorteren, filteren naar advertenties |||

@@ -9,7 +9,6 @@
 ## Configuration
 * [Version Control](https://github.com/Hiddevdp/blok-tech/wiki/git)
 * [Local Dev Environment](https://github.com/Hiddevdp/blok-tech/wiki/local)
-* [Linters and Standards](https://github.com/Hiddevdp/blok-tech/wiki/linters)
 * [Deployment](https://github.com/Hiddevdp/blok-tech/wiki/deployment)
 
 ## Server-side

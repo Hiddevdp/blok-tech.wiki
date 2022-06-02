@@ -14,4 +14,4 @@ Uiteindelijk heb ik ervoor gekozen alleen het lichtblauw en oranje de kiezen, di
 
 Ook heb ik een logo gekozen dat eigenlijk de naam is in een speciaal font:
 
-![Kleurenpalet](https://github.com/Hiddevdp/blok-tech/blob/main/static/media/logoblack.png)
+![Logo](https://github.com/Hiddevdp/blok-tech/blob/main/static/media/logoblack.png)

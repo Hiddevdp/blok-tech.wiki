@@ -5,3 +5,7 @@ Think about the look and feel of your application. Create a moodboard, a brand t
 Methods that can be used for research:
 * https://cmdmethods.nl/cards/stepping-stones/mood-board
 * http://styletil.es
+
+Voor het design van de app wilde ik een simpele app met grote knoppen en velle kleuren, hiervoor heb ik een palet gevonden:
+
+![Kleurenpalet](https://github.com/Hiddevdp/blok-tech/blob/main/static/media/palet.png)

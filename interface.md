@@ -7,3 +7,7 @@ You'll probably want to turn your screens into a wireflow to get a feel for the 
 Methods that can be used for research:
 * https://cmdmethods.nl/cards/workshop/sketching
 * https://cmdmethods.nl/cards/stepping-stones/design-specification
+
+Ik heb als eerst op papier mijn idee uitgewerkt tot een lofi wireflow:
+
+![Lofi](https://github.com/adam-p/markdown-here/raw/master/src/common/images/icon48.png "Logo Title Text 1")

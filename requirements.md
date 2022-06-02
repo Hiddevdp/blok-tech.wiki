@@ -6,14 +6,14 @@ Methods that can be used for research:
 * https://cmdmethods.nl/cards/stepping-stones/requirement-list
 * https://en.wikipedia.org/wiki/MoSCoW_method
 
-#M
+### M
 - login, account maken
 - advertentie plaatsen
 - zoeken, sorteren, filteren naar advertenties
 - reageren op advertenties
 
-#S
+### S
 - Chatfunctie om te communiceren met leraar
 
-#C
+### C
 - Betaalfunctie om voor de lessen te kunnen betalen binnen de app

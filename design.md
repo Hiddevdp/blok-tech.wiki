@@ -12,6 +12,6 @@ Voor het design van de app wilde ik een simpele app met grote knoppen en velle k
 
 Uiteindelijk heb ik ervoor gekozen alleen het lichtblauw en oranje de kiezen, dit omdat ik het met 4 kleuren wat druk vond.
 
-Ook heb ik een logo gekozen dat eigenlijk de naam is in een speciaal font.
+Ook heb ik een logo gekozen dat eigenlijk de naam is in een speciaal font:
 
 ![Kleurenpalet](https://github.com/Hiddevdp/blok-tech/blob/main/static/media/logoblack.png)

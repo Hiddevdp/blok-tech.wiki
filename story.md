@@ -16,9 +16,3 @@ De laatste werd mijn uiteindelijke idee en die heb ik verder uitgewerkt daar dez
 
 - Als ik iets wil leren, wil ik een platform waar ik kan zoeken naar mensen die dat kunnen en iemand dat willen aanleren (tegen betaling), zodat diegene mij kan helpen dit te leren.
 
-En requirements list:
-
-- login, account
-- advertentie plaatsen
-- zoeken, sorteren, filteren
-- reageren op advertenties

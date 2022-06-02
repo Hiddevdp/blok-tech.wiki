@@ -1,3 +1,10 @@
 # Feedback
 
-This page can be used to document feedback your received from teachers or students.
+##### Meeting Backend met Sonja
+
+Een paar kleine verbeteringen voor een voldoende
+- ReadME.md compleet maken
+
+Extra
+- code mag netter
+- misschien extra feature als sorteren en/of filteren

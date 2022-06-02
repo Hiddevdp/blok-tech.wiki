@@ -1,13 +1,5 @@
 # Concept
 
-Write about your ideas and concepts you have come up with for the matching application.
+Mijn concept was eerst een app waar mensen van alles konden aanbieden en accepteren zoals het verkopen van iets of het aanbieden van lessen in een bepaalde skill. Dit doordat ik het altijd fascinerend vind hoe op bijvoorbeeld marktplaats of zelfs de facebook pagina "ruil en verkoophoekje" van mijn dorp zoveel verschillends wordt aangeboden. Hierna heb ik gekozen om dit idee iets meer af te bakenen en het te focussen op het uitwisselen van skills, daaruit is ook de naam van mijn concept uit gekomen "Skills.com". Met de feature dat je als aanbieder een advertentie kan plaatsen op de app om gevonden te worden door mensen die interesse hebben om iets van jou te leren.
 
-- Did you look at other matching applications for ideas?
-- What features do other matching applications have?
 
-Methods that can be used for research:
-* https://cmdmethods.nl/cards/library/benchmark-creation
-* https://cmdmethods.nl/cards/library/best-good-and-bad-practices
-* https://cmdmethods.nl/cards/library/competitive-analysis
-* https://cmdmethods.nl/cards/stepping-stones/concept
-* https://cmdmethods.nl/cards/workshop/ideation

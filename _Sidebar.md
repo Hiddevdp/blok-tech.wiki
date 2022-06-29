@@ -18,7 +18,6 @@
 
 ## Client-side
 * [Progressive Enhancement](https://github.com/Hiddevdp/blok-tech/wiki/enhancement)
-* [API's research](https://github.com/Hiddevdp/blok-tech/wiki/api)
 * [Client-side Component](https://github.com/Hiddevdp/blok-tech/wiki/component)
 
 ## Meta 

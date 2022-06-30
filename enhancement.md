@@ -22,6 +22,7 @@ Na wat research kwam ik bij [mapbox](https://www.mapbox.com/) terecht en in een 
 > - Chrome latest.
 > - Firefox latest.
 > - Microsoft Edge 13 (with the most recent Windows 10 update).
+
 [Mapbox.com](https://docs.mapbox.com/help/troubleshooting/mapbox-browser-support/)
 
 ### Geolocation Api
